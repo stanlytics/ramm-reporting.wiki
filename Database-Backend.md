@@ -22,7 +22,7 @@ The **column_defs** table consists of the following fields:
 * **is_unique** - within the table, is this column the unique identifier (primary key) for that table?
 * **is_index** - should this column be used in an index - TODO - haven't implemented this anywhere yet other than holding this entry
 
-Note that when populating this data, most of it is sourced directly from the schema as queried through the RAMM API, however, **is_unique** and **is_index** are manually populated
+Note that when populating this data, most of it is sourced directly from the schema as queried through the RAMM API, however, **is_unique** and **is_index** are manually populated as these are not explicitly defined anywhere in the RAMM API schema definitions.
 
 ## Functions
 There are two convenience functions currently exist ...
